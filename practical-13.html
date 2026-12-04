@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Cards</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            height: 100%;
+            background-color: darkblue;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            padding: 18px 10px 4px;
+            font-size: 32px;
+            letter-spacing: 3px;
+        }
+
+        .tagline {
+            text-align: center;
+            color: gold;
+            padding-bottom: 14px;
+        }
+
+        .grid {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            grid-template-rows: repeat(2,1fr);
+            background-color: lightyellow;
+        }
+
+        .card {
+            width: 80%;                    
+            height: 90%;                   
+            margin: auto;                  
+            padding: 15px;                 
+            border: 4px solid darkred;    
+            border-radius: 10px;
+            background-color: lightblue;   
+            text-align: center;
+        }
+
+        .icon  { font-size: 40px; }
+        .card h2 { margin: 6px 0; color: darkred; }
+        .card p  { margin: 6px 0; font-size: 14px; }
+
+        .card ul {
+            list-style: none;
+            font-size: 14px;
+            line-height: 1.7;
+            background-color: white;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        .price {
+            background-color: darkred;
+            color: white;
+            padding: 6px;
+            font-weight: bold;
+            font-size: 16px !important;
+        }
+
+        .btn {
+            display: block;
+            margin-top: 8px;
+            padding: 8px;
+            background-color: darkblue;
+            color: white;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        
+        .wide {
+            box-sizing: content-box;
+            background-color: lightgreen;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            padding: 12px;
+            font-size: 14px;
+        }
+
+        @page { size: A4; margin: 0; }
+        @media print {
+            html, body { height: 297mm; }
+            body { overflow: hidden; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>OUR PRODUCTS</h1>
+    <p class="tagline">Best quality gadgets at the best prices</p>
+
+    <div class="grid">
+        <div class="card">
+            <div class="icon">💻</div>
+            <h2>Laptop</h2>
+            <p>Fast, light and perfect for students.</p>
+            <ul>
+                <li>8GB RAM</li>
+                <li>512GB SSD</li>
+                <li>10 hour battery</li>
+            </ul>
+            <p class="price">Rs. 50,000</p>
+            <span class="btn">Buy Now</span>
+        </div>
+
+        
+        <div class="card wide">
+            <div class="icon">📱</div>
+            <h2>Phone</h2>
+            <p>Great camera and smooth display.</p>
+            <ul>
+                <li>6GB RAM</li>
+                <li>128GB storage</li>
+                <li>50MP camera</li>
+            </ul>
+            <p class="price">Rs. 20,000</p>
+            <span class="btn">Buy Now</span>
+        </div>
+
+        <div class="card">
+            <div class="icon">⌚</div>
+            <h2>Watch</h2>
+            <p>Tracks your health and fitness.</p>
+            <ul>
+                <li>Heart rate monitor</li>
+                <li>Water resistant</li>
+                <li>7 day battery</li>
+            </ul>
+            <p class="price">Rs. 5,000</p>
+            <span class="btn">Buy Now</span>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎧</div>
+            <h2>Headphones</h2>
+            <p>Clear sound with deep bass.</p>
+            <ul>
+                <li>Noise cancelling</li>
+                <li>Bluetooth 5.0</li>
+                <li>30 hour battery</li>
+            </ul>
+            <p class="price">Rs. 3,000</p>
+            <span class="btn">Buy Now</span>
+        </div>
+
+        <div class="card">
+            <div class="icon">📷</div>
+            <h2>Camera</h2>
+            <p>Capture every moment in detail.</p>
+            <ul>
+                <li>24MP sensor</li>
+                <li>Full HD video</li>
+                <li>Wi-Fi sharing</li>
+            </ul>
+            <p class="price">Rs. 35,000</p>
+            <span class="btn">Buy Now</span>
+        </div>
+
+        <div class="card">
+            <div class="icon">📟</div>
+            <h2>Tablet</h2>
+            <p>Great for notes, movies and games.</p>
+            <ul>
+                <li>10 inch screen</li>
+                <li>4GB RAM</li>
+                <li>64GB storage</li>
+            </ul>
+            <p class="price">Rs. 15,000</p>
+            <span class="btn">Buy Now</span>
+        </div>
+    </div>
+
+    <p class="footer">The green Phone card uses content-box, so it looks wider than the others.</p>
+</body>
+</html>

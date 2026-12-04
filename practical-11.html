@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Fundamentals Showcase</title>
+
+
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+ 
+     header {
+      background-color: rgb(5, 5, 70); 
+      color: rgb(242, 239, 239);
+      padding: 2.5vh 4vw; 
+      border-bottom: 4px solid skyblue;
+    }
+
+    .subtitle {
+      font-family: 'Courier New', monospace;
+      font-size: 1rem; 
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgb(148, 163, 184); 
+      margin-top: 5px;
+    }
+
+    #highlight-box {
+      background-color: rgba(56, 189, 248, 0.15); 
+      border-left: 5px solid rgb(114, 114, 150);
+      padding: 15px; 
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 style="margin: 0; font-size: 2 rem; color: white; text-shadow: 1px 1px 2px black;">
+      CSS Styling & Layout Showcase
+    </h1>
+    <p class="subtitle">Inline &bull; Internal &bull; External Stylesheets</p>
+  </header>
+
+  <main class="grid-container">
+
+    <section class="card">
+     <h2>1. CSS Selectors</h2>
+     <p id="highlight-box">CSS selectors are patterns used to target specific HTML elements so you can apply styles to them.</p>
+         
+      <ul>
+        <li><strong>Element (h2):</strong> Targets all tags of that type.</li>
+        <li><strong>Class (.card):</strong> Reusable styles across multiple elements.</li>
+        <li><strong>ID (#highlight-box):</strong> Targets one unique element.</li>
+      </ul>
+    </section>
+
+
+    <section class="card">
+      <h2>2. Color Formats</h2>
+      <p id="highlight-box">CSS supports multiple ways to define color values:</p>
+      <ul>
+        <li> Named Colors: Simple color words like red, blue, or black (e.g., color: red;)</span></li>
+        <li> RGB: Red, green, and blue values from 0 to 255 (e.g., rgb(255, 0, 0)).</li>
+        <li> RGBA: Same as RGB, plus transparency from 0 (invisible) to 1 (solid) (e.g., rgba(255, 0, 0, 0.5)).</li>
+        <li> HEX: A # followed by 6 hex digits for red, green, and blue (e.g., #ff0000 is red, or #f00 for short).</li>
+      </ul>
+    </section>
+
+
+    <section class="card">
+      <h2>3. CSS Units</h2>
+      <p>Sizing relies on absolute and relative measurement units:</p>
+      <p id="highlight-box">CSS units define how big or spaced-out elements and text appear on a page.</p>
+
+      <ul>
+        <li><strong>px:</strong> Fixed pixels (e.g., <code>15px</code> padding).</li>
+        <li><strong>rem:</strong> Relative to root font size.</li>
+        <li><strong>%:</strong> Percentage of the parent container.</li>
+        <li><strong>vh / vw :</strong> Percentage of viewport height/width.</li>
+      </ul>
+    </section>
+
+    
+    <section class="card">
+      <h2>4. Typography & Text</h2>
+      <p id="highlight-box">
+        "Good typography makes text legible, readable, and visually appealing."
+      </p>
+      <p>CSS typography controls the style, size, spacing, and visual hierarchy of text on a webpage.  </p>
+      <p class="text-demo">
+        Demonstrating <u>underline</u>, <strong>bold weight</strong>, 
+        <span style="text-decoration: line-through;">strikethrough</span>, 
+        and controlled line-height spacing.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed to fit 100% of the viewport & exactly 1 printed page with zero margins.</p>
+  </footer>
+
+</body>
+</html>

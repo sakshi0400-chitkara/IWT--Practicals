@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>practical 10</title>
+        <meta name="description" content="Accessible student portal of Chitkara University Punjab with clear navigation, labelled forms and keyboard support.">
+    </head>
+    <body>
+
+        <header>
+            <h1 align="center" style="color:darkslateblue">CHITKARA UNIVERSITY PUNJAB - STUDENT PORTAL</h1>
+
+        </header>
+
+        <main>
+
+            <section>
+                <h2>Latest Notices</h2>
+                <ul>
+                    <li><strong>Exam:</strong> Mid-term timetable is now available.</li>
+                    <li><strong>Placement:</strong> Registration closes on 30 October 2026.</li>
+                    <li><strong>Scholarship:</strong> Applications are open until 15 November 2026.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2> My Courses</h2>
+                <table border="1">
+                
+                        <tr>
+                            <th width="300">Subject</th>
+                            <th width="300">Faculty</th>
+                            <th width="300">Attendance</th>
+                        </tr>
+                    
+                        <tr>
+                            <th>Data Structures</th>
+                            <td>Dr. Rajiv Singh</td>
+                            <td>88%</td>
+                        </tr>
+
+                        <tr>
+                            <th>Database Management Systems</th>
+                            <td>Dr. Meera Kaur</td>
+                            <td>92%</td>
+                        </tr>
+
+                        <tr>
+                            <th>Web Technologies</th>
+                            <td>Dr. Anita Sharma</td>
+                            <td>85%</td>
+                        </tr>
+                
+                </table>
+            </section>
+
+            <section>
+                <h2>Student Registration</h2>
+                <p>Fields marked with * are required.</p>
+                <form>
+
+                    <fieldset>
+                        <legend>Personal Details</legend>
+
+                        <label for="fullname">FULL NAME *</label>
+                        <input type="text" id="fullname" name="fullname" autocomplete="name" required minlength="2" maxlength="50">
+                        <small>(Enter your name as on your mark sheet.)</small> <br><br>
+
+                        <label for="email">EMAIL *</label>
+                        <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required>
+
+                        <label for="phone">PHONE NUMBER *</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="10-digit number" maxlength="10"> <br><br>
+
+                        <label for="dob">DATE OF BIRTH *</label>
+                        <input type="date" id="dob" name="dob" required><br><br>
+
+                        <label for="fulladress">FULL ADDRESS*</label>
+                        <input type="text" id="fulladress" name="fulladress" autocomplete="name" required minlength="2" maxlength="200">
+                         <br><br>
+                         <label for="permanentadress">PERMANENT ADDRESS*</label>
+                        <input type="text" id="permanentadress" name="permanentadress" autocomplete="name" required minlength="2" maxlength="200">
+                         <small>same as your full <address></address></small><br><br>
+
+
+                        <label for="course">COURSE *</label>
+                        <select id="course" name="course" required>
+                            <option>SELECT A COURSE</option>
+                            <option>CSE CORE</option>
+                            <option>CSE AIML</option>
+                            <option>CIVIL</option>
+                            <option>ELECTRICAL</option>
+                            <option>MECHANICAL</option>
+                        </select>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Gender *</legend>
+                        <input type="radio" name="gender" id="male" value="male" required>
+                        <label for="male">MALE</label>
+                        <input type="radio" name="gender" id="female" value="female">
+                        <label for="female">FEMALE</label>
+                        <input type="radio" name="gender" id="other" value="other">
+                        <label for="other">OTHER</label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Hobbies (optional)</legend>
+                        <input type="checkbox" name="hobbies" id="reading" value="reading">
+                        <label for="reading">READING</label>
+                        <input type="checkbox" name="hobbies" id="music" value="music">
+                        <label for="music">MUSIC</label>
+                        <input type="checkbox" name="hobbies" id="sports" value="sports">
+                        <label for="sports">SPORTS</label>
+                    </fieldset>
+
+                    <p>
+                        <input type="checkbox" id="agree" name="agree" required>
+                        <label for="agree">I confirm that the details above are correct. *</label>
+                    </p>
+
+                    <button type="submit">REGISTER</button>
+                </form>
+            </section>
+        </main>
+    </body>
+    </html>

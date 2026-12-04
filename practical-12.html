@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+    <style>
+         body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: darkblue;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            font-size: 17px;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            margin: 0;
+            padding: 18px;
+            font-size: 32px;
+            letter-spacing: 4px;
+        }
+
+        h2 {
+            color: darkred;
+            margin: 0 0 10px 0;
+            font-size: 21px;
+            border-bottom: 2px solid darkred;
+        }
+
+        p {
+            margin: 6px 0;
+            line-height: 1.4;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 22px;
+            line-height: 1.8;
+        }
+
+        
+        .box {
+            flex: 1;
+            padding: 15px 30px;
+            border-top: 3px solid darkblue;
+        }
+
+        .a { background-color: lightyellow; }
+        .b { background-color: lightblue; }
+
+        
+        .cols { display: flex; gap: 30px; }
+        .cols div { flex: 1; }
+
+        #photo {
+            float: right;
+            width: 110px;
+            height: 140px;
+            background-color: lightgray;
+            border: 2px solid black;
+            text-align: center;
+            line-height: 140px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 6px;
+            text-align: center;
+        }
+
+        th { background-color: darkred; color: white; }
+
+        .footer {
+            color: white;
+            padding: 12px 30px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 15px;
+        }
+               @page { size: A4; margin: 0; }
+        @media print {
+            html, body { height: 297mm; }
+            body { overflow: hidden; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1>STUDENT PROFILE</h1>
+
+    <div class="box a">
+        <div class="cols">
+            <div>
+                <h2>Professional Information</h2>
+                <p><b>Name:</b> sakshi</p>
+                <p><b>Roll No:</b> 2610990400</p>
+                <p><b>Course:</b> Computer Science Engineering</p>
+                <p><b>University:</b> Chitkara University Punjab</p>
+                <p><b>Semester:</b> 1st</p>
+            </div>
+            <div>
+                <h2>Personal Information</h2>
+                <div id="photo"> <img src="ss.png" alt="Profile Photo" height="150", width="100"> </div>
+                <p><b>Address:</b> sector 7, kurukshetra</p>
+                <p><b>State:</b> Haryana, India</p>
+                <p><b>DOB:</b> 16-10-2008</p>
+                <p><b>Blood Group:</b> B+</p>
+                <p><b>Contact:</b> 9999999999</p>
+                <p><b>Email:</b> sakshi@gmail.com</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="box b">
+        <div class="cols">
+            <div>
+                <h2>Hobbies</h2>
+                <ul>
+                    <li>Dancing</li>
+                    <li>Reading books</li>
+                    <li>Listening to music</li>
+                    <li>Exploring nature</li>
+                </ul>
+            </div>
+            <div>
+                <h2>Skills</h2>
+                <ul>
+                    <li>HTML and CSS</li>
+                    <li>C Programming</li>
+                    <li>Communication</li>
+                    <li>Teamwork</li>
+                </ul>
+            </div>
+            <div>
+                <h2>Languages</h2>
+                <ul>
+                    <li>English</li>
+                    <li>Hindi</li>
+                    <li>Punjabi</li>
+                    <li>Haryanvi</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="box a">
+        <h2>More About Me</h2>
+        <p>I am a hardworking student who loves learning new things in technology and beyond. I enjoy balancing logical thinking from coding with the creative side of life. I believe every challenge is a chance to grow, whether in the classroom or on stage. My goal is to build a successful career in technology while nurturing my passions.</p>
+    </div>
+
+    <div class="box b">
+        <h2>Education</h2>
+        <table>
+            <tr>
+                <th>Class</th>
+                <th>Board / University</th>
+                <th>Year</th>
+                <th>Percentage</th>
+            </tr>
+            <tr>
+                <td>10th</td>
+                <td>CBSE</td>
+                <td>2022</td>
+                <td>90%</td>
+            </tr>
+            <tr>
+                <td>12th</td>
+                <td>CBSE</td>
+                <td>2024</td>
+                <td>88%</td>
+            </tr>
+            <tr>
+                <td>B.E. (CSE)</td>
+                <td>Chitkara University</td>
+                <td>Pursuing</td>
+                <td>-</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="box a">
+        <div class="cols">
+            <div>
+                <h2>Father's Information</h2>
+                <p><b>Name:</b> Mr. Father Name</p>
+                <p><b>Phone:</b> 9999999999</p>
+            </div>
+            <div>
+                <h2>Mother's Information</h2>
+                <p><b>Name:</b> Mrs. Mother Name</p>
+                <p><b>Phone:</b> 9999999999</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <span>I declare that the above information is true.</span>
+        <span>Signature: ______________</span>
+    </div>
+</body>
+</html>

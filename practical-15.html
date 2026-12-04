@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Pulse News</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+      color: rgb(40, 40, 47);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: rgb(35, 35, 50);
+      color: white;
+      padding: 2.5vh 4vw;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    header h1 {
+      font-size: 1.65rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    main {
+      flex: 1;
+      width: 92vw;
+      max-width: 1280px;
+      margin: 3vh auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .featured {
+      background-color: rgb(5, 5, 45);
+      color: white;
+      padding: 1.5em;
+      border-radius: 0.5rem;
+    }
+
+    .featured h2 {
+      font-size: 1.45rem;
+      margin-bottom: 0.5em;
+    }
+
+    .card {
+      background-color: rgb(219, 219, 200);
+      padding: 1.2em;
+      border-radius: 0.5rem;
+      border: 1px solid rgb(44, 42, 42);
+      display: flex;
+      flex-direction: column;
+      gap: 0.45em;
+    }
+
+    .tag {
+      display: inline-block;
+      width: fit-content;
+      background-color: white;
+      color: rgb(10, 131, 179);
+      font-size: 0.78rem;
+      font-weight: bold;
+      padding: 0.2em 0.6em;
+      border-radius: 0.25rem;
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+    }
+
+    p {
+      font-size: 0.96rem;
+      line-height: 1.5;
+    }
+
+    footer {
+      background-color: rgb(7, 3, 33);
+      color: rgb(199, 196, 196);
+      text-align: center;
+      padding: 2vh 4vw;
+      font-size: 0.875rem;
+    }
+
+    @media (min-width: 600px) {
+      header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      main {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .featured {
+        grid-column: span 2;
+      }
+    }
+
+    @media (min-width: 992px) {
+      html {
+        font-size: 18px;
+      }
+
+      main {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .featured {
+        grid-column: span 4;
+      }
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      body {
+        min-height: 100vh;
+      }
+
+      main {
+        width: 94%;
+        margin: 2vh auto;
+        grid-auto-rows: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Daily Pulse</h1>
+    <nav>
+      <a href="#">World</a>
+      <a href="#">Tech</a>
+      <a href="#">Science</a>
+      <a href="#">Business</a>
+      <a href="#">Health</a>
+      <a href="#">Sports</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="featured">
+      <h2>Breaking: Global Clean Energy & Grid Expansion Reaches New High</h2>
+      <p>Countries across Asia, Europe, and the Americas connect record solar, wind, and storage capacity to cut peak electricity costs.</p>
+    </article>
+
+    <article class="card">
+      <span class="tag">Tech</span>
+      <h3>Faster Solid-State Batteries</h3>
+      <p>New prototypes charge to eighty percent in under ten minutes while holding capacity longer in cold weather.</p>
+    </article>
+
+    <article class="card">
+      <span class="tag">Science</span>
+      <h3>Deep-Ocean Neutrino Array</h3>
+      <p>Sensors beneath the sea record high-energy cosmic signals that help astronomers map distant galaxies.</p>
+    </article>
+
+    <article class="card">
+      <span class="tag">Business</span>
+      <h3>Regional Rail Links Expand</h3>
+      <p>High-speed commuter corridors shorten daily travel times between major industrial and university hubs.</p>
+    </article>
+
+    <article class="card">
+      <span class="tag">Health</span>
+      <h3>Sleep &amp; Focus Study</h3>
+      <p>Researchers find consistent wake times improve memory retention and daytime energy more than extra weekend hours.</p>
+    </article>
+
+    <article class="card">
+      <span class="tag">Sports</span>
+      <h3>National League Finals Preview</h3>
+      <p>Top-seeded teams prepare for a decisive weekend series after a dramatic semifinal comeback.</p>
+    </article>
+
+    <article class="card">
+      <span class="tag">World</span>
+      <h3>Urban Tree Canopy Drive</h3>
+      <p>Cities plant drought-resistant native trees along avenues and school yards to lower summer street heat.</p>
+    </article>
+
+    <article class="card">
+      <span class="tag">Tech</span>
+      <h3>Open Tools for Local Weather</h3>
+      <p>Automated neighborhood stations share real-time rainfall and air-quality updates with farmers and planners.</p>
+    </article>
+
+    <article class="card">
+      <span class="tag">Science</span>
+      <h3>Seed Vault Adds Rare Crops</h3>
+      <p>Botanists preserve heat-tolerant grain varieties to protect food diversity in changing climates.</p>
+    </article>
+
+  </main>
+
+  <footer>
+    <p>  2026 Daily Pulse News Portal</p>
+  </footer>
+
+</body>
+</html>

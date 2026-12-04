@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>practical 9</title>
+        <meta name="description" content="Student portal of Chitkara University Punjab: check notices, attendance and results, and send feedback.">
+    </head>
+    <body>
+
+        <header>
+            <h1 style="color:darkgreen" align=center>CHITKARA UNIVERSITY PUNJAB - STUDENT PORTAL</h1>
+            <p style="color:darkgreen" align="center">Welcome, student. Use the menu below to move around the portal.</p>
+
+        </header>
+
+
+            <section>
+                <fieldset>
+                    <h2>Home</h2>
+                <p>Check your notices, view your courses, log in to your account and send feedback from one place.</p>
+                <p>
+                    <button type="button">VIEW ATTENDANCE</button>
+                    <button type="button">VIEW RESULTS</button>
+                    <button type="button">DOWNLOAD TIMETABLE</button>
+                </p>
+                </fieldset>
+                
+            </section>
+
+            <section>
+                <h2>My Courses</h2>
+                <table border="2">
+                    <tr>
+                        <th width="300">Subject</th>
+                        <th width="300">Faculty</th>
+                        <th width="300">Attendance</th>
+                    </tr>
+                    <tr>
+                        <td>Data Structures</td>
+                        <td>Dr. Rajiv Singh</td>
+                        <td>88%</td>
+                    </tr>
+                    <tr>
+                        <td>Database Management Systems</td>
+                        <td>Dr. Meera Kaur</td>
+                        <td>92%</td>
+                    </tr>
+                    <tr>
+                        <td>Web Technologies</td>
+                        <td>Dr. Anita Sharma</td>
+                        <td>85%</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section>
+                <h2>Student Login</h2>
+
+                <form>
+                    <label for="roll">ROLL NO.:</label>
+                    <input type="text" id="roll" name="roll" placeholder="10-digit roll no." >
+
+                    <label for="password">PASSWORD:</label>
+                    <input type="password" id="password" name="password" required minlength="8" maxlength="20"><br><br>
+
+                    <button type="submit">LOGIN</button><br><br>
+                    <button type="reset">CLEAR</button>
+                </form>
+            </section>
+
+            <section>
+                <h2>Send Feedback</h2>
+                <fieldset>
+                <form>
+                    <label for="name">NAME:</label>
+                    <input type="text" id="name" name="name" required minlength="2" maxlength="40">
+
+                    <label for="email">EMAIL:</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required> 
+
+                    <label for="topic">TOPIC:</label>
+                    <select id="topic" name="topic" required>
+                        <option value="">SELECT</option>
+                        <option>ACADEMICS</option>
+                        <option>HOSTEL</option>
+                        <option>LIBRARY</option>
+                        <option>PORTAL PROBLEM</option>
+                    </select> <br><br>
+
+                    <label for="message">MESSAGE:</label> <br>
+                    <textarea id="message" name="message" rows="4" cols="50" required minlength="10" maxlength="300" placeholder="Write at least 10 characters"></textarea> <br><br>
+                </fieldset>
+
+                    <button type="submit">SUBMIT FEEDBACK</button><br>
+                    <button type="reset">RESET</button>
+                </form>
+            </section>
+
+        </body>
+        </html>

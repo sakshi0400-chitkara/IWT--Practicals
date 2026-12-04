@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html { background-color: darkred; }
+
+    
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background-color: darkred;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            padding: 18px 10px;
+        }
+
+        h1 { font-size: 32px; letter-spacing: 3px; }
+        .tag { color: gold; margin-top: 4px; }
+
+        
+        .section {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 12px 25px;
+        }
+
+        .a { background-color: lightyellow; }
+        .b { background-color: lightblue; }
+        .c { background-color: #c8e6c9; }
+
+        .section h2 {
+            text-align: center;
+            color: darkred;
+            margin-bottom: 10px;
+            border-bottom: 2px solid darkred;
+        }
+
+        
+        .items {
+            flex: 1;
+            display: flex;
+            flex-direction: row;       
+            flex-wrap: wrap;       
+            gap: 15px;                 
+            justify-content: center;   
+            align-items: stretch;      
+        }
+
+        
+        .card {
+            flex: 1 1 200px;
+            display: flex;
+            flex-direction: column;         
+            justify-content: space-between; 
+            align-items: center;            
+            text-align: center;
+            padding: 10px;
+            border: 3px solid darkred;
+            border-radius: 10px;
+            background-color: white;
+        }
+
+        .icon { font-size: 36px; }
+        .cardh3 { color: darkred; }
+        .card p { font-size: 14px; }
+
+        .price {
+            background-color: darkred;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-weight: bold;
+        }
+
+    
+        footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            padding: 14px 25px;
+            color: white;
+            font-size: 14px;
+        }
+
+        
+        @media (max-width: 600px) {
+            h1 { font-size: 24px; }
+            .section { padding: 12px 15px; }
+            footer { flex-direction: column; text-align: center; }
+        }
+
+    
+        @page { size: A4; margin: 0; }
+        @media print {
+            html, body { height: 297mm; }
+            body { overflow: hidden; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>TASTY BITES RESTAURANT</h1>
+        <p class="tag">Fresh food, made with love</p>
+    </header>
+
+    <div class="section a">
+        <h2>STARTERS</h2>
+        <div class="items">
+            <div class="card">
+                <div class="icon">🍢</div>
+                <h3>Paneer Tikka</h3>
+                <p>Grilled paneer cubes with spicy marinade.</p>
+                <span class="price">Rs. 180</span>
+            </div>
+            <div class="card">
+                <div class="icon">🥟</div>
+                <h3>Spring Rolls</h3>
+                <p>Crispy rolls stuffed with fresh vegetables.</p>
+                <span class="price">Rs. 120</span>
+            </div>
+            <div class="card">
+                <div class="icon">🍲</div>
+                <h3>Tomato Soup</h3>
+                <p>Hot and creamy soup with garlic bread.</p>
+                <span class="price">Rs. 90</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section b">
+        <h2>MAIN COURSE</h2>
+        <div class="items">
+            <div class="card">
+                <div class="icon">🍛</div>
+                <h3>Butter Paneer</h3>
+                <p>Rich creamy gravy served with butter naan.</p>
+                <span class="price">Rs. 250</span>
+            </div>
+            <div class="card">
+                <div class="icon">🍚</div>
+                <h3>Veg Biryani</h3>
+                <p>Fragrant rice cooked with spices and raita.</p>
+                <span class="price">Rs. 200</span>
+            </div>
+            <div class="card">
+                <div class="icon">🍕</div>
+                <h3>Cheese Pizza</h3>
+                <p>Loaded with cheese and fresh toppings.</p>
+                <span class="price">Rs. 300</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section c">
+        <h2>DESSERTS AND DRINKS</h2>
+        <div class="items">
+            <div class="card">
+                <div class="icon">🍮</div>
+                <h3>Gulab Jamun</h3>
+                <p>Soft sweet balls in warm sugar syrup.</p>
+                <span class="price">Rs. 80</span>
+            </div>
+            <div class="card">
+                <div class="icon">🍨</div>
+                <h3>Ice Cream</h3>
+                <p>Vanilla, chocolate or strawberry scoops.</p>
+                <span class="price">Rs. 100</span>
+            </div>
+            <div class="card">
+                <div class="icon">🥤</div>
+                <h3>Cold Coffee</h3>
+                <p>Chilled coffee blended with ice cream.</p>
+                <span class="price">Rs. 120</span>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <span>Open: 11 AM - 11 PM</span>
+        <span>Call: 9999999999</span>
+        <span>Ambala, Haryana</span>
+    </footer>
+</body>
+</html>
